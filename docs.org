@@ -6,7 +6,7 @@
 
 Whether to install Namida.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -22,7 +22,7 @@ enabling my Cachix substituter to avoid building packages.
 
 Whether to install the very latest snapshot version, instead of =8.6.7=.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -35,13 +35,13 @@ launch namida with this command to login to your google account:
 LIBGL_ALWAYS_SOFTWARE=1 namida
 #+end_src
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
 *** programs.namida.icon
 
-Type: str
+Type: =str=
 
 One of
 
@@ -84,7 +84,7 @@ define it directly by knowing the json key.
 
 Whether to enable directly set json keys.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -92,7 +92,7 @@ Default: =false=
 
 Define valid namida json keys here. Written to =~/.namida/namida_settings.json=.
 
-Type: Attribute Set
+Type: =attrset=
 
 Default:
 
@@ -105,7 +105,7 @@ Default:
 Whether to merge values set here with values defined in
 =programs.namida.settings=.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -121,7 +121,7 @@ At this point, this documentation page assumes =cfg= is
 Whether to configure Namida through this module and use the Namida defaults,
 loaded from here.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -138,7 +138,7 @@ Can take three values:
 + ="light"=
 + ="system"=
 
-Type: str
+Type: =str=
 
 Default: ="system"=
 
@@ -146,7 +146,7 @@ Default: ="system"=
 
 Whether miniplayer should take track's artwork colors
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -154,7 +154,7 @@ Default: =false=
 
 Whether to set pitch black background
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -162,7 +162,7 @@ Default: =false=
 
 Whether to automatically pick player colors from music's artwork
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -170,7 +170,7 @@ Default: =true=
 
 Whether to animate theme, not sure about this one :V
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -182,7 +182,7 @@ The values set here are ignored if =cfg.appearance.autoColor= is set to =true=
 
 Takes a Hexadecimal Hash color, in RGBA format.
 
-Type: str
+Type: =str=
 
 Default: light: ="#9c99c1ff"= dark: ="#4e4c72ff"=
 
@@ -192,7 +192,7 @@ Default: light: ="#9c99c1ff"= dark: ="#4e4c72ff"=
 
 Whether to extract (feat. X) and (ft. X) artists.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -200,7 +200,7 @@ Default: =true=
 
 Whether to exclude folders where =.nomedia= is found.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -208,7 +208,7 @@ Default: =false=
 
 Whether to use filename to remove duplicates of a same track.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -216,7 +216,7 @@ Default: =false=
 
 Whether to index videos.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -224,7 +224,7 @@ Default: =true=
 
 Define minimum file size for tracks to be indexed, in bytes.
 
-Type: int
+Type: =int=
 
 Default: =102400=
 
@@ -232,7 +232,7 @@ Default: =102400=
 
 Define minimum track duration for tracks to be indexed, in seconds.
 
-Type: int
+Type: =int=
 
 Default: =25=
 
@@ -240,7 +240,7 @@ Default: =25=
 
 Whether to refresh index on startup.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -248,7 +248,7 @@ Default: =false=
 
 Whether to cache artworks.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -256,7 +256,7 @@ Default: =true=
 
 Whether to group artworks from different tracks in albums.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -264,7 +264,7 @@ Default: =false=
 
 Whether to hash artworks.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -272,7 +272,7 @@ Default: =false=
 
 Strings that separate genres in metadata.
 
-Type: listOf str
+Type: =listOf str=
 
 Default:
 
@@ -284,7 +284,7 @@ Default:
 
 Strings that separate artists in metadata.
 
-Type: listOf str
+Type: =listOf str=
 
 Default:
 
@@ -297,7 +297,7 @@ Default:
 Elements to identify albums. Valid values are ="albumName"=, ="year"=, or
 ="albumArtist"=.
 
-Type: listOf str
+Type: =listOf str=
 
 Default:
 
@@ -309,7 +309,7 @@ Default:
 
 Paths that will be indexed by namida.
 
-Type: listOf str
+Type: =listOf str=
 
 Default:
 
@@ -321,7 +321,7 @@ Default:
 
 Paths that will not be indexed by namida.
 
-Type: listOf str
+Type: =listOf str=
 
 Default:
 #+begin_src nix
@@ -334,7 +334,7 @@ Default:
 
 Floating Action Button in player.
 
-Type: str
+Type: =str=
 
 One of
 
@@ -349,7 +349,7 @@ Default: ="none"=
 
 The tab that opens by default when the application starts.
 
-Type: str
+Type: =str=
 
 One of
 
@@ -373,7 +373,7 @@ The order and selection of tabs displayed in the navigation bar.
 
 See =defaultTab= for valid values.
 
-Type: listOf str
+Type: =listOf str=
 
 Default:
 
@@ -385,7 +385,7 @@ Default:
 
 Whether to enable blur.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -393,7 +393,7 @@ Default: =false=
 
 Whether to enable glow.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -401,7 +401,7 @@ Default: =false=
 
 Whether to enable parallax.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -409,7 +409,7 @@ Default: =true=
 
 Whether to display time in 12h format.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -417,7 +417,7 @@ Default: =true=
 
 Format for displaying date and time.
 
-Type: str
+Type: =str=
 
 Default: ="MMM yyyy"=
 
@@ -441,7 +441,7 @@ Default: =0.9=
 
 Whether to display third row.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -449,7 +449,7 @@ Default: =true=
 
 Whether to display a third item in each row.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -457,7 +457,7 @@ Default: =false=
 
 Whether to display favorite button.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -465,7 +465,7 @@ Default: =true=
 
 String that separates elements of a track.
 
-Type: str
+Type: =str=
 
 Default: ="•"=
 
@@ -477,7 +477,7 @@ Configurations for album tiles in player.
 
 Whether to display a small box containing the track number in the album page.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -485,7 +485,7 @@ Default: =true=
 
 Whether to display album date at Album Card's top right.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -493,7 +493,7 @@ Default: =true=
 
 Whether to add spacing to thumbnail for uniform arrangement.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -501,7 +501,7 @@ Default: =false=
 
 Height for all album tiles.
 
-Type: int
+Type: =int=
 
 Default: =90=
 
@@ -509,7 +509,7 @@ Default: =90=
 
 Size of album thumbails.
 
-Type: int
+Type: =int=
 
 Default: =90=
 
@@ -517,7 +517,7 @@ Default: =90=
 
 Whether to force square album thumbnails.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -529,7 +529,7 @@ Configurations for track tiles in player.
 
 Height for all track tiles.
 
-Type: int
+Type: =int=
 
 Default: =90=
 
@@ -537,7 +537,7 @@ Default: =90=
 
 Size of track thumbails.
 
-Type: int
+Type: =int=
 
 Default: =90=
 
@@ -545,7 +545,7 @@ Default: =90=
 
 Whether to force square track thumbnails.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -579,7 +579,7 @@ One of
 
 Action when swiping track to the left.
 
-Type: str
+Type: =str=
 
 Default: ="playafter"=
 
@@ -587,7 +587,7 @@ Default: ="playafter"=
 
 Action when swiping track to the right.
 
-Type: str
+Type: =str=
 
 Default: ="openinfo"=
 
@@ -630,67 +630,67 @@ Valid elements are one of
 
 **** cfg.customization.miniPlayer.layout.row1.element1
 
-Type: str
+Type: =str=
 
 Default: ="title"=
 
 **** cfg.customization.miniPlayer.layout.row1.element2
 
-Type: str
+Type: =str=
 
 Default: ="none"=
 
 **** cfg.customization.miniPlayer.layout.row1.element3
 
-Type: str
+Type: =str=
 
 Default: ="none"=
 
 **** cfg.customization.miniPlayer.layout.row2.element1
 
-Type: str
+Type: =str=
 
 Default: ="artists"=
 
 **** cfg.customization.miniPlayer.layout.row2.element2
 
-Type: str
+Type: =str=
 
 Default: ="none"=
 
 **** cfg.customization.miniPlayer.layout.row2.element3
 
-Type: str
+Type: =str=
 
 Default: ="none"=
 
 **** cfg.customization.miniPlayer.layout.row3.element1
 
-Type: str
+Type: =str=
 
 Default: ="album"=
 
 **** cfg.customization.miniPlayer.layout.row3.element2
 
-Type: str
+Type: =str=
 
 Default: ="year"=
 
 **** cfg.customization.miniPlayer.layout.row3.element3
 
-Type: str
+Type: =str=
 
 Default: ="none"=
 
 **** cfg.customization.miniPlayer.layout.rightItem1
 
-Type: str
+Type: =str=
 
 Default: ="duration"=
 
 **** cfg.customization.miniPlayer.layout.rightItem2
 
-Type: str
+Type: =str=
 
 Default: ="none"=
 
@@ -702,7 +702,7 @@ Customization options for Namida miniplayer.
 
 Whether to enable party effect.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -710,7 +710,7 @@ Default: =false=
 
 Whether to switch colors in party effect.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -718,7 +718,7 @@ Default: =true=
 
 Whether to enable moving particles effect.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -726,7 +726,7 @@ Default: =true=
 
 Intensity of thumbnails animations, described in a percentage divisible by 4.
 
-Type: int from 0 to 100
+Type: =ints.between 0 100=
 
 Default: =100=
 
@@ -734,7 +734,7 @@ Default: =100=
 
 Intensity of thumbnails animations, described in a percentage divisible by 4.
 
-Type: int from 0 to 100
+Type: =ints.between 0 100=
 
 Default: =40=
 
@@ -742,7 +742,7 @@ Default: =40=
 
 Intensity of thumbnails animations, described in a percentage divisible by 4.
 
-Type: int from 0 to 100
+Type: =ints.between 0 100=
 
 Default: =40=
 
@@ -750,7 +750,7 @@ Default: =40=
 
 Whether to invert animations.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -758,7 +758,7 @@ Default: =false=
 
 Amount of bars for the waveform of the track.
 
-Type: int from 40 to 400
+Type: =ints.between 40 100=
 
 Default: =80=
 
@@ -766,7 +766,7 @@ Default: =80=
 
 Whether to display audio info in player.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -774,7 +774,7 @@ Default: =false=
 
 Whether to display artist before title.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -790,7 +790,7 @@ Default: =1.0=
 
 Whether to open lyrics by double clicking the track's artwork.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -824,7 +824,7 @@ Valid actions are one of
 
 Action on artwork click.
 
-Type: str
+Type: =str=
 
 Default: ="none"=
 
@@ -832,7 +832,7 @@ Default: ="none"=
 
 Action on artwork long press.
 
-Type: str
+Type: =str=
 
 Default: ="none"=
 
@@ -844,7 +844,7 @@ Default: ="none"=
 
 Whether to enable Gapless Playback
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -856,7 +856,7 @@ Lyrics related options in player.
 
 Whether to prefer track embedded lyrics over lyrics from internet sources.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -864,7 +864,7 @@ Default: =false=
 
 Source to get lyrics from.
 
-Type: str
+Type: =str=
 
 One of
 
@@ -895,7 +895,7 @@ Valid sources are
 
 Source to get albums images from
 
-Type: listOf str
+Type: =listOf str=
 
 Default:
 
@@ -907,7 +907,7 @@ Default:
 
 Source to get artists images from
 
-Type: listOf str
+Type: =listOf str=
 
 Default:
 
@@ -922,7 +922,7 @@ Default:
 Define language used by namida. Check [[file:./nix/availableLanguages.nix][availableLanguages.nix]] to see supported
 languages.
 
-Type: str
+Type: =str=
 
 Default: $LANG value or ="en_US.UTF-8"=
 
@@ -932,19 +932,19 @@ Max Cache sizes, in MiB.
 
 *****  cfg.cacheSizes.image
 
-Type: int
+Type: =int=
 
 Default: =256=
 
 *****  cfg.cacheSizes.audio
 
-Type: int
+Type: =int=
 
 Default: =4096=
 
 *****  cfg.cacheSizes.video
 
-Type: int
+Type: =int=
 
 Default: =8192=
 
@@ -954,7 +954,7 @@ Default: =8192=
 
 Location defined to store Namida backups.
 
-Type: str
+Type: =str=
 
 Default ="${config.home.homeDirectory}/Namida/Backups"=
 
@@ -963,7 +963,7 @@ Default ="${config.home.homeDirectory}/Namida/Backups"=
 Interval in which Namida creates new backups, in days. Set to 0 to disable
 backups.
 
-Type: int
+Type: =int=
 
 Default: =7=
 
@@ -973,7 +973,7 @@ Default: =7=
 
 Whether to scroll by tapping on the scroll track.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -981,7 +981,7 @@ Default: =false=
 
 Whether to drag anywhere on the scroll track to scroll.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -989,7 +989,7 @@ Default: =true=
 
 Whether to enable smooth scrolling.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -997,7 +997,7 @@ Default: =true=
 
 Whether to enable tilting cards effect.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -1005,7 +1005,7 @@ Default: =false=
 
 Whether to enable gradient tiles and cards.
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -1017,7 +1017,7 @@ Configurations for the CSD(Client-Side Decorations) from Namida.
 
 Whether to enable Window decorations
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
@@ -1025,7 +1025,7 @@ Default: =true=
 
 Style for minimize, maximize and close buttons.
 
-Type: str
+Type: =str=
 
 One of
 
@@ -1049,7 +1049,7 @@ Default: ="auto"=
 
 Whether to enable Youtube Style Player button switcher.
 
-Type: bool
+Type: =bool=
 
 Default: =false=
 
@@ -1057,7 +1057,7 @@ Default: =false=
 
 Preferred Search Tab
 
-Type: str
+Type: =str=
 
 One of
 
