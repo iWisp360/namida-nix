@@ -840,7 +840,7 @@ Default: ="none"=
 
 **** Player
 
-*****  cfg.player.gaplessPlayback
+***** cfg.player.gaplessPlayback
 
 Whether to enable Gapless Playback
 
@@ -848,11 +848,11 @@ Type: =bool=
 
 Default: =false=
 
-*****  cfg.player.lyrics
+***** cfg.player.lyrics
 
 Lyrics related options in player.
 
-*****  cfg.player.lyrics.prioritizeEmbedded
+***** cfg.player.lyrics.prioritizeEmbedded
 
 Whether to prefer track embedded lyrics over lyrics from internet sources.
 
@@ -860,7 +860,7 @@ Type: =bool=
 
 Default: =false=
 
-*****  cfg.player.lyrics.sources
+***** cfg.player.lyrics.sources
 
 Source to get lyrics from.
 
@@ -874,15 +874,15 @@ One of
 
 Default: ="auto"=
 
-*****  cfg.player.lyrics.stretchDuration
+***** cfg.player.lyrics.stretchDuration
 
 Whether to stretch lyrics duration
 
-Type: bool
+Type: =bool=
 
 Default: =true=
 
-*****  cfg.player.imagesSources
+***** cfg.player.imagesSources
 
 Configuration for tracks images sources
 
@@ -891,7 +891,7 @@ Valid sources are
 - ="local"=
 - ="lastfm"=
 
-*****  cfg.player.imagesSources.albums
+***** cfg.player.imagesSources.albums
 
 Source to get albums images from
 
@@ -903,7 +903,7 @@ Default:
   [ "lastfm" "local" ]
 #+end_src
 
-*****  cfg.player.imagesSources.artists
+***** cfg.player.imagesSources.artists
 
 Source to get artists images from
 
@@ -917,7 +917,7 @@ Default:
 
 **** Language
 
-*****  cfg.language
+***** cfg.language
 
 Define language used by namida. Check [[file:./nix/availableLanguages.nix][availableLanguages.nix]] to see supported
 languages.
@@ -930,19 +930,19 @@ Default: $LANG value or ="en_US.UTF-8"=
 
 Max Cache sizes, in MiB.
 
-*****  cfg.cacheSizes.image
+***** cfg.cacheSizes.image
 
 Type: =int=
 
 Default: =256=
 
-*****  cfg.cacheSizes.audio
+***** cfg.cacheSizes.audio
 
 Type: =int=
 
 Default: =4096=
 
-*****  cfg.cacheSizes.video
+***** cfg.cacheSizes.video
 
 Type: =int=
 
@@ -950,7 +950,7 @@ Default: =8192=
 
 **** Backup
 
-*****  cfg.backup.location
+***** cfg.backup.location
 
 Location defined to store Namida backups.
 
@@ -958,7 +958,7 @@ Type: =str=
 
 Default ="${config.home.homeDirectory}/Namida/Backups"=
 
-*****  cfg.backup.autoBackupInterval
+***** cfg.backup.autoBackupInterval
 
 Interval in which Namida creates new backups, in days. Set to 0 to disable
 backups.
