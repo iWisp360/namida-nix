@@ -1,6 +1,7 @@
-#+begin_center
+#+title: Namida player for Nix/Home Manager
+#+author: iWisp360
 
-* Namida player for Nix/Home Manager
+#+begin_center
 
 [[/iWisp360/namida-nix/issues][Plz Contribute]]
 
