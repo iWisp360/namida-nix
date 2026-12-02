@@ -12,8 +12,10 @@ Default: =false=
 
 #+begin_quote
 Namida depends on libraries not packaged on nixpkgs. As such, I recommend
-following [[https://garnix.io/docs/ci/caching][this guide]] to enable the Garnix substituter on your
-=configuration.nix=.
+enabling my Cachix substituter to avoid building packages.
+
++ Url: =https://namida-nix.cachix.org=
++ Public Key: =namida-nix.cachix.org-1:0XnwdSaWlrvwOzckblOlUTqn67K9IXFVces5WFplANQ==
 #+end_quote
 
 *** programs.namida.useBetaPackage
