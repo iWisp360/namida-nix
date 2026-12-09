@@ -25,30 +25,12 @@
   at-spi2-core,
   fontconfig,
   glib-networking,
-  rustPlatform,
   gst_all_1,
   webkitgtk_4_1,
   libsoup_3,
   ...
 }:
 let
-  rhttp =
-    let
-      src = fetchgit {
-        url = "https://codeberg.org/MSOB7YY/rhttp";
-        rev = "7a0fb576c7dc916e3671e164aec0c4bcf919bc08";
-        hash = "sha256-d6TTr8MSDnIX7KT0ouEnUIYfoQvtEpeL1gffolXQvhE=";
-      };
-
-      manifest = (lib.importTOML "${src}/rhttp/rust/Cargo.toml").package;
-    in
-    rustPlatform.buildRustPackage {
-      pname = manifest.name;
-      inherit (manifest) version;
-      src = src + "/rhttp/rust";
-      cargoLock.lockFile = "${src}/rhttp/rust/Cargo.lock";
-      RUSTFLAGS = "--cfg reqwest_unstable";
-    };
   deps = [
     mpv-unwrapped
     cairo
@@ -68,7 +50,6 @@ let
     at-spi2-core
     fontconfig
     glib-networking
-    rhttp
     webkitgtk_4_1
     libsoup_3
   ];
@@ -99,7 +80,6 @@ stdenv.mkDerivation {
     cp * $out -rv
 
     ln -sv $out/namida $out/bin/namida
-    ln -sfv ${rhttp}/lib/librhttp.so $out/lib/librhttp.so
     ln -sv ${audiowaveform}/bin/audiowaveform $out/bin/audiowaveform
     ln -sv ${ffmpeg}/bin/ffmpeg $out/bin/ffmpeg
     ln -sv ${ffmpeg}/bin/ffprobe $out/bin/ffprobe
