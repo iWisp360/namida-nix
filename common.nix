@@ -60,18 +60,15 @@ let
   };
 in
 stdenv.mkDerivation {
-  name = "namida${if icon != "default" then "-${icon}" else ""}-${variant}";
+  name = "namida${lib.optionalString icon != "default" "-${icon}"}-${variant}";
   pname = "namida";
   inherit src version;
-
   nativeBuildInputs = [
     autoPatchelfHook
   ];
 
   buildInputs = deps;
-
   sourceRoot = ".";
-
   installPhase = ''
     runHook preInstall
 
