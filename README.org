@@ -1,5 +1,6 @@
 #+title: Namida player for Nix/Home Manager
 #+author: iWisp360
+#+options: toc:nil
 
 #+begin_center
 
