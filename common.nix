@@ -25,7 +25,6 @@
   at-spi2-core,
   fontconfig,
   glib-networking,
-  gst_all_1,
   webkitgtk_4_1,
   libsoup_3,
   ...
@@ -97,10 +96,7 @@ stdenv.mkDerivation {
 
   postFixup = ''
     wrapProgram $out/bin/namida \
-      --set FONTCONFIG_FILE "${fontconfig.out}/etc/fonts/fonts.conf" \
-      --set FONTCONFIG_PATH "${fontconfig.out}/etc/fonts" \
       --set GIO_EXTRA_MODULES "${glib-networking}/lib/gio/modules" \
-      --set GST_PLUGIN_SYSTEM_PATH_1_0 "${gst_all_1.gstreamer}/lib/gstreamer-1.0:${gst_all_1.gst-plugins-base}/lib/gstreamer-1.0:${gst_all_1.gst-plugins-good}/lib/gstreamer-1.0" \
       --prefix LD_LIBRARY_PATH : "${lib.makeLibraryPath deps}:$out/lib"
   '';
 
