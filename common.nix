@@ -60,7 +60,7 @@ let
   };
 in
 stdenv.mkDerivation {
-  name = "namida${lib.optionalString icon != "default" "-${icon}"}-${variant}";
+  name = "namida${lib.optionalString (icon != "default") "-${icon}"}-${variant}";
   pname = "namida";
   inherit src version;
   nativeBuildInputs = [
