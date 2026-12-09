@@ -4,7 +4,7 @@
 
 #+begin_center
 
-[[/iWisp360/namida-nix/issues][Plz Contribute]]
+[[https://codeberg.org/iWisp360/namida-nix/issues][Plz Contribute]]
 
 This flake brings you a native derivation for *Namida*, as well as a *home
 manager* module for configuration if you want to.
