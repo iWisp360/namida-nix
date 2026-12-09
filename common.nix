@@ -9,7 +9,7 @@
   cairo,
   gdk-pixbuf,
   gtk3,
-  libz,
+  zlib,
   pango,
   harfbuzz,
   libcxx,
@@ -55,7 +55,7 @@ let
     gdk-pixbuf
     gtk3
     dbus
-    libz
+    zlib
     pango
     harfbuzz
     libcxx
