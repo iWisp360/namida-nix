@@ -5,11 +5,11 @@
   ...
 }:
 let
-  buildNumber = "261120140";
-  version = "8.6.7-beta";
+  buildNumber = "261203171";
+  version = "8.8.0-beta";
   src = fetchurl {
     url = "https://github.com/namidaco/namida-snapshots/releases/download/${version}%2B${buildNumber}/namida-v${version}.linux.tar.gz";
-    hash = "sha256-r6xn2IVdZNbg81x6jSAGUhYB9xe12bZrBHCxvRDVGnE=";
+    hash = "sha256-4rU9EGy/ExFB0ydZ83IPc/V4urHilueGtZjJ4iLkKqw=";
   };
 
   variant = "beta";
