@@ -10,14 +10,6 @@ Type: =bool=
 
 Default: =false=
 
-#+begin_quote
-Namida depends on libraries not packaged on nixpkgs. As such, I recommend
-enabling my Cachix substituter to avoid building packages.
-
-+ Url: =https://namida-nix.cachix.org=
-+ Public Key: =namida-nix.cachix.org-1:0XnwdSaWlrvwOzckblOlUTqn67K9IXFVces5WFplANQ==
-#+end_quote
-
 *** programs.namida.useBetaPackage
 
 Whether to install the very latest snapshot version, instead of =8.6.7=.

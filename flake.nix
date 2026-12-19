@@ -59,11 +59,4 @@
           inherit (inputs) home-manager;
         };
     };
-
-  nixConfig = {
-    extra-substituters = [ "https://namida-nix.cachix.org" ];
-    extra-trusted-public-keys = [
-      "namida-nix.cachix.org-1:0XnwdSaWlrvwOzckblOlUTqn67K9IXFVces5WFplANQ="
-    ];
-  };
 }
