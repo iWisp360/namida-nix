@@ -2,6 +2,8 @@
   callPackage,
   fetchurl,
   icon ? "default",
+  enableVideoAssociation ? true,
+  enableAudioAssociation ? true,
   ...
 }:
 let
@@ -19,5 +21,7 @@ callPackage ./common.nix {
     variant
     src
     icon
+    enableVideoAssociation
+    enableAudioAssociation
     ;
 }

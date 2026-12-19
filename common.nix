@@ -27,6 +27,10 @@
   glib-networking,
   webkitgtk_4_1,
   libsoup_3,
+  makeDesktopItem,
+  copyDesktopItems,
+  enableVideoAssociation,
+  enableAudioAssociation,
   ...
 }:
 let
@@ -65,6 +69,18 @@ stdenv.mkDerivation {
   inherit src version;
   nativeBuildInputs = [
     autoPatchelfHook
+    copyDesktopItems
+  ];
+
+  desktopItems = [
+    (import ./desktopFile.nix {
+      inherit
+        makeDesktopItem
+        enableAudioAssociation
+        enableVideoAssociation
+        lib
+        ;
+    })
   ];
 
   buildInputs = deps;
@@ -87,6 +103,8 @@ stdenv.mkDerivation {
       mv ${icon}/namida_icon_${icon}.256.png $out/share/icons/hicolor/256x256/apps/namida.png
       mv ${icon}/namida_icon_${icon}.512.png $out/share/icons/hicolor/512x512/apps/namida.png
     fi
+
+    rm -rf $out/share/applications/*
 
     runHook postInstall
   '';

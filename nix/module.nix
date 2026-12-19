@@ -4,13 +4,14 @@
   home-manager,
   pkgs,
   osConfig,
-  inputs,
-  jq,
   ...
 }:
 let
   cfg = config.programs.namida;
-  helpers = import ./helpers.nix { inherit lib jq; };
+  helpers = import ./helpers.nix {
+    inherit lib;
+    inherit (pkgs) jq;
+  };
 in
 {
   options.programs.namida = with lib; {
@@ -18,12 +19,10 @@ in
     useBetaPackage = mkEnableOption "Namida Snapshots(Beta)";
     package = mkOption {
       type = types.package;
-      default =
-        inputs.self.packages.${pkgs.stdenv.hostPlatform.system}."${
-          if cfg.useBetaPackage then "beta" else "default"
-        }${
-          if cfg.icon == "default" then "" else "-${cfg.icon}"
-        }";
+      default = pkgs.callPackage (if cfg.useBetaPackage then ../beta.nix else ../default.nix) {
+        inherit (cfg) icon;
+        inherit (cfg.desktop) enableVideoAssociation enableAudioAssociation;
+      };
 
       description = "Namida package to use";
     };
@@ -53,6 +52,7 @@ in
       };
     };
 
+    desktop = import ./desktop.nix { inherit types mkOption; };
     settings = mkOption {
       default.enable = false;
 
@@ -83,7 +83,10 @@ in
           ''
             mkdir -p ${config.home.homeDirectory}/.namida
             ${helpers.settingsWriteScript "${config.home.homeDirectory}/.namida/namida_settings.json" (
-              import ./jsonText.nix { inherit cfg lib jq; }
+              import ./jsonText.nix {
+                inherit cfg lib;
+                inherit (pkgs) jq;
+              }
             )}
 
             ${helpers.settingsWriteScript "${config.home.homeDirectory}/.namida/namida_settings_extra.json" (
