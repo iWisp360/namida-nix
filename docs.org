@@ -101,6 +101,24 @@ Type: =bool=
 
 Default: =true=
 
+*** programs.namida.desktop
+
+**** programs.namida.desktop.enableVideoAssociation
+
+Whether to make Namida selectable as a video player when opening video files.
+
+Type: =bool=
+
+Default: =true=
+
+**** programs.namida.desktop.enableAudioAssociation
+
+Whether to make Namida selectable as an audio player when opening audio files
+
+Type: =bool=
+
+Default: =true=
+
 *** programs.namida.settings
 
 #+begin_quote
