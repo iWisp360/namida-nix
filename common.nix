@@ -134,7 +134,10 @@ stdenv.mkDerivation {
 
     platforms = [
       "x86_64-linux"
-    ];
+    ]
+    ++ (lib.optionals (variant == "beta") [
+      "aarch64-linux"
+    ]);
 
     broken = false;
   };
