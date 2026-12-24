@@ -37,25 +37,30 @@ Type: =str=
 
 One of
 
-+ ="tired"=
-+ ="spooky"=
-+ ="space"=
-+ ="shade"=
-+ ="original"=
-+ ="namiween"=
-+ ="namichin"=
-+ ="hollow"=
-+ ="glowy"=
-+ ="enhanced"=
-+ ="eddy"=
-+ ="cutsie"=
-+ ="default"=
-+ ="retro"=
-+ ="pastel"=
-+ ="ookami"=
-+ ="jellyda"=
-+ ="kyunda"=
-+ ="tetoda"=
+#+begin_src nix
+  [
+    "cutsie"
+    "cutsieda"
+    "dokida"
+    "eddy"
+    "enhanced"
+    "glowy"
+    "hollow"
+    "jellyda"
+    "kyunda"
+    "monet"
+    "namichin"
+    "namiween"
+    "ookami"
+    "original"
+    "pastel"
+    "retro"
+    "space"
+    "spooky"
+    "tetoda"
+    "tired"
+  ]
+#+end_src
 
 #+begin_quote
 If you want to preview the icons, check out
