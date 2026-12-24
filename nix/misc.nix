@@ -1,12 +1,27 @@
-{ types, mkOption }:
+{
+  types,
+  mkOption,
+  mkEnableOption,
+}:
 # These settings are a bit hidden, so they are here instead of common places
 mkOption {
   default = { };
   type = types.submodule {
     options = {
       jellysInvasion = mkOption {
-        type = types.bool;
-        default = true;
+        type = types.submodule {
+          options = {
+            enable = mkEnableOption "Whether to enable jellies";
+            colors = mkOption {
+              default = { };
+              type = types.submodule {
+                options.enable = mkEnableOption "Whether to enable jellies color palette on the app";
+              };
+            };
+          };
+        };
+
+        default = { };
         description = "jellys all across the deep oceans";
       };
 

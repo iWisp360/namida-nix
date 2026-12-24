@@ -3,6 +3,7 @@
   staticLibraryTab = customization.navigationBar.defaultTab;
   ytStyleButtonSwitcher = misc.ytStylePlayerButtonSwitcher;
   preferredSearchType = misc.preferredSearchTab;
+  jellysPalette = misc.jellysInvasion.colors.enable;
   inherit (misc)
     tapToScroll
     enhancedDragToScroll

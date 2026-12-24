@@ -70,13 +70,21 @@ in
           backup = import ./backup.nix { inherit config types mkOption; };
           cacheSizes = import ./cacheSizes.nix { inherit types mkOption; };
           player = import ./player.nix { inherit types mkOption; };
-          misc = import ./misc.nix { inherit types mkOption; };
+          misc = import ./misc.nix { inherit types mkOption mkEnableOption; };
         };
       };
     };
   };
 
   config = lib.mkIf cfg.enable {
+    assertions = [
+      {
+        assertion =
+          cfg.settings.misc.jellysInvasion.colors.enable -> cfg.settings.misc.jellysInvasion.enable;
+        message = "Don't enable the jellies color palette if jellies are disabled";
+      }
+    ];
+
     home = {
       packages = [ cfg.package ];
       activation.namidaPatchConf = lib.mkIf cfg.settings.enable (
