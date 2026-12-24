@@ -16,9 +16,7 @@
         };
 
         inherit (nixpkgs) lib;
-
-        icons = import ./nix/icons.nix;
-
+        icons = builtins.attrNames (import ./nix/icons.nix);
         mkIconPkgs =
           variant:
           let

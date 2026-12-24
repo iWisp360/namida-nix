@@ -27,12 +27,16 @@ in
       description = "Namida package to use";
     };
 
-    icon = mkOption {
-      type = types.enum ((import ./icons.nix) ++ [ "default" ]);
+    icon =
+      let
+        icons = builtins.attrNames (import ./icons.nix);
+      in
+      mkOption {
+        type = types.enum (icons ++ [ "default" ]);
 
-      default = "default";
-      description = "Icon to use";
-    };
+        default = "default";
+        description = "Icon to use";
+      };
 
     settingsRaw = mkOption {
       default = {
