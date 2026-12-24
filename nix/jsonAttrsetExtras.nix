@@ -8,5 +8,6 @@
     enhancedDragToScroll
     smoothScrolling
     tiltingCardsEffect
+    jellysInvasion
     ;
 }

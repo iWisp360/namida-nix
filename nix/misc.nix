@@ -4,6 +4,12 @@ mkOption {
   default = { };
   type = types.submodule {
     options = {
+      jellysInvasion = mkOption {
+        type = types.bool;
+        default = true;
+        description = "jellys all across the deep oceans";
+      };
+
       tapToScroll = mkOption {
         type = types.bool;
         default = false;
