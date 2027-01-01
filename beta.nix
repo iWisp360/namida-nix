@@ -8,8 +8,8 @@
   ...
 }:
 let
-  buildNumber = "261219180";
-  version = "8.9.0-beta";
+  buildNumber = "270101000";
+  version = "9.1.0-beta";
   inherit (stdenv.hostPlatform) system;
   src = fetchurl {
     url =
@@ -22,9 +22,9 @@ let
 
     hash =
       if system == "x86_64-linux" then
-        "sha256-4rU9EGy/ExFB0ydZ83IPc/V4urHilueGtZjJ4iLkKqw="
+        "sha256-gZ3fwJIn1QU5WaQvc+Nra5gDlHoNT/WoqI8873hcfaI="
       else if system == "aarch64-linux" then
-        "sha256-brMYBDXG7xsjzmNl2kHu48CE4vw7kvs0BOuOImP7ybY="
+        "sha256-hCTFy2+riEI124NSc1xmflj/hhgZJTL2Khfv4ELb+EQ="
       else
         throw "System not supported: ${system}";
   };
